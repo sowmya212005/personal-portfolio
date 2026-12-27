@@ -48,3 +48,33 @@ footer{border-top:1px solid var(--line);padding:1.5rem 0;text-align:center}
 
 /* Printing always uses light colours */
 @media print{body,body.dark{--bg:#fff;--card:#fff;--text:#000;--line:#ccc}main p.text-center{display:none}}
+/* Dark Mode */
+
+body.dark-mode {
+  background-color: #121827 !important;
+  color: #f1f5f9 !important;
+}
+
+body.dark-mode .navbar,
+body.dark-mode .box {
+  background-color: #1e293b !important;
+  color: #f1f5f9 !important;
+}
+
+body.dark-mode .nav-link,
+body.dark-mode .navbar-brand,
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode p {
+  color: #f1f5f9 !important;
+}
+
+body.dark-mode footer {
+  background-color: #0f172a !important;
+  color: white !important;
+}
+
+body.dark-mode a {
+  color: #93c5fd;
+}
+
